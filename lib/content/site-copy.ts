@@ -8,9 +8,9 @@ export const PORTFOLIO_LEAD =
 
 export const FIKRLESS_WEBSITE_SCROLL_IMAGE = {
   src: "/portfolio/fikrless-website/full-page.webp",
-  alt: "Scrolling through the FikrLess website homepage — hero, services, webinars, team, internships, articles, and testimonials",
+  alt: "Scrolling through the FikrLess website homepage — hero, what's on your mind, three steps to a first session, specialists, articles, and community stories",
   width: 1440,
-  height: 6678,
+  height: 7212,
 };
 
 export type CaseStudySummary = {
