@@ -134,7 +134,7 @@ export default function Footer() {
         />
 
         <div className="flex flex-col items-center gap-3 text-xs text-[var(--color-text-muted)] sm:flex-row sm:justify-center sm:gap-6">
-          <p>© 2026 NexOra Digital Studio. All rights reserved.</p>
+          <p>© 2026 NexOra Digital Studio. All rights reserved. Registered in Lahore, Pakistan.</p>
           <Link href="/cookies" className="hover:text-[var(--color-cyan)]">
             Cookie policy
           </Link>
