@@ -5,6 +5,7 @@ import { useForm } from "react-hook-form";
 import DepthCard from "@/components/ui/DepthCard";
 import { CONTACT_EMAIL, CONTACT_PROJECT_TYPES } from "@/lib/constants";
 import { CARD_BODY_PADDING_CLASS, LINK_ACCENT_CLASS } from "@/lib/styles";
+import { trackLead } from "@/lib/tracking";
 
 type ContactFormValues = {
   name: string;
@@ -65,6 +66,7 @@ export default function ContactForm({
       }
 
       setSubmitted(true);
+      trackLead();
       reset();
     } catch (error) {
       setSubmitError(

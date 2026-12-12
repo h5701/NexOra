@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { DM_Sans, Space_Grotesk } from "next/font/google";
 import ChatWidget from "@/components/chatbot/ChatWidget";
 import ScrollProgressLine from "@/components/layout/ScrollProgressLine";
+import CookieConsent from "@/components/consent/CookieConsent";
 import "./globals.css";
 
 const display = Space_Grotesk({
@@ -39,6 +40,7 @@ export default function RootLayout({
         <ScrollProgressLine />
         {children}
         <ChatWidget />
+        <CookieConsent />
       </body>
     </html>
   );

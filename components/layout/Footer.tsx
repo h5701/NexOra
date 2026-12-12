@@ -6,6 +6,7 @@ import {
   NAV_LINKS,
   PAGE_CONTAINER_CLASS,
 } from "@/lib/constants";
+import CookieSettingsButton from "@/components/consent/CookieSettingsButton";
 import { LINK_ACCENT_CLASS, LINK_FOOTER_CLASS } from "@/lib/styles";
 
 const columnHeadingClass =
@@ -132,9 +133,13 @@ export default function Footer() {
           aria-hidden="true"
         />
 
-        <p className="text-center text-xs text-[var(--color-text-muted)]">
-          © 2026 NexOra Digital Studio. All rights reserved.
-        </p>
+        <div className="flex flex-col items-center gap-3 text-xs text-[var(--color-text-muted)] sm:flex-row sm:justify-center sm:gap-6">
+          <p>© 2026 NexOra Digital Studio. All rights reserved.</p>
+          <Link href="/cookies" className="hover:text-[var(--color-cyan)]">
+            Cookie policy
+          </Link>
+          <CookieSettingsButton className="hover:text-[var(--color-cyan)]" />
+        </div>
       </div>
     </footer>
   );
