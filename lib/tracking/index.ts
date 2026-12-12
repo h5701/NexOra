@@ -1,12 +1,26 @@
 /**
  * Ad tracking (Meta Pixel + LinkedIn Insight Tag), loaded only after the
- * visitor accepts cookies. IDs come from Vercel environment variables, so
- * nothing loads until they are set.
+ * visitor accepts cookies. These IDs are public (they appear in the page
+ * source on every site that uses them). Env vars can override them; set an
+ * env var to "off" to disable that tag.
  */
 
-export const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID ?? "";
-export const LINKEDIN_PARTNER_ID =
-  process.env.NEXT_PUBLIC_LINKEDIN_PARTNER_ID ?? "";
+const DEFAULT_META_PIXEL_ID = "2223025058637913"; // Meta dataset "NexOra Website Pixel"
+const DEFAULT_LINKEDIN_PARTNER_ID = "10287978"; // LinkedIn ad account 539780090
+
+function pickId(envValue: string | undefined, fallback: string) {
+  if (envValue === "off") return "";
+  return envValue || fallback;
+}
+
+export const META_PIXEL_ID = pickId(
+  process.env.NEXT_PUBLIC_META_PIXEL_ID,
+  DEFAULT_META_PIXEL_ID,
+);
+export const LINKEDIN_PARTNER_ID = pickId(
+  process.env.NEXT_PUBLIC_LINKEDIN_PARTNER_ID,
+  DEFAULT_LINKEDIN_PARTNER_ID,
+);
 
 export const TRACKING_ENABLED = Boolean(META_PIXEL_ID || LINKEDIN_PARTNER_ID);
 
