@@ -121,12 +121,11 @@ export default function PrivacyPage() {
 
             <h2 className={headingClass}>Where your data goes</h2>
             <p className={bodyClass}>
-              Our team works in Pakistan, and some of the services above are
-              based in the United States. This means your data may be handled
-              outside the UK. When that happens, we rely on the safeguards the
-              law allows, such as the UK Extension to the EU-US Data Privacy
-              Framework or standard contract terms, and we only give our team
-              access to what they need for your project.
+              Our team works in Pakistan, and some of the tools we use (such
+              as Calendly, Vercel, Meta and LinkedIn) are run by US companies.
+              So your data may be handled outside the UK. We only use tools
+              that protect it as UK law requires, and our team only sees what
+              they need for your project.
             </p>
 
             <h2 className={headingClass}>How long we keep it</h2>
