@@ -157,9 +157,9 @@ export default function PrivacyPage() {
               back. Email <Email /> and we will reply within one month.
             </p>
             <p className={bodyClass}>
-              If you are unhappy with how we handled your data, please tell us
-              first. You can also complain to the UK Information
-              Commissioner&apos;s Office at{" "}
+              Something not right? Email us at <Email /> and we&apos;ll put it
+              right. You also have the right to contact the UK Information
+              Commissioner&apos;s Office (
               <a
                 href="https://ico.org.uk/make-a-complaint/"
                 className="underline"
@@ -168,7 +168,7 @@ export default function PrivacyPage() {
               >
                 ico.org.uk
               </a>
-              .
+              ).
             </p>
 
             <h2 className={headingClass}>Changes</h2>
